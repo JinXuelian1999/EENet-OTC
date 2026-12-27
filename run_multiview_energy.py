@@ -225,8 +225,6 @@ def main():
                         help='Valid dataset.')
     parser.add_argument('--test_dataset', type=str, default='./processed_data_refine3/tatic_2000_test.txt',
                         help='Test dataset.')
-    parser.add_argument('--open_dataset', type=str, default='./processed_data_refine3/cic2017_open.txt',
-                        help='Open dataset.')
     parser.add_argument('--dataset_name', type=str, default='tatic',
                         help='Dataset name.')
     parser.add_argument('--mix', type=bool, default=False,
