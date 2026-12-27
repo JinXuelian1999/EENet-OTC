@@ -1,10 +1,10 @@
-# UBENet
-Code of the paper titled "UBENet: An Uncertainty-Based Early-Exit Neural Network for Fast and Accurate Network Traffic Classification".
+# EENet-OTC
+Code of the paper titled "An Early-Exit Neural Network for Fast and Accurate Open-World Network Traffic Classification".
 
 ## Table of Contents
 
 - [Requirements](#requirements)
-- [Using UBENet](#using-ubenet)
+- [Using EENet-OTC](#using-eenet-otc)
 
 ## Requirements
 
@@ -16,7 +16,7 @@ Code of the paper titled "UBENet: An Uncertainty-Based Early-Exit Neural Network
 - torch == 2.8.0
 - transformers == 4.53.2
 
-## Using UBENet
+## Using EENet-OTC
 
 First, process the known-class and unknown-class traffic data.
 
@@ -36,7 +36,7 @@ Then, train CART decision trees using the traffic features extracted by the feat
 python analyze_multiview_energy.py
 ```
 
-Finally, evaluate the performance of UBENet.
+Finally, evaluate the performance of EENet-OTC.
 
 ```
 python evaluate_exittrans_multiview_energy.py --labels_num 28 --packet_num 12 --packet_len 128 --trained_path ./tatic3exit-12*128-multiview-energy_-10_-1 --load_model_path ./models/tatic_finetuned_model_12packet_128bytes_multiview_energy_-10_-1.bin --tree_path ./trained_trees_tatic3exit_multiview_energy_12_128.ep
