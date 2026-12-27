@@ -234,6 +234,7 @@ def main():
     parser.add_argument('--two_model', type=bool, default=False,
                         help='Use two models or not.')
     args = parser.parse_args()
+    
     # Load the hyperparameters from the config file.
     args = load_hyperparam(args)
     set_seed(args.seed)
