@@ -141,7 +141,7 @@ def earlyexit_features():
                         help='Valid dataset.')
     parser.add_argument('--test_dataset', type=str, default='./processed_data_refine3/tatic_2000_test.txt',
                         help='Test dataset.')
-    parser.add_argument('--open_dataset', type=str, default='./processed_data_refine3/cic2017_open.txt',
+    parser.add_argument('--open_dataset', type=str, default=None,
                         help='Open dataset.')
     parser.add_argument('--trained_path', type=str, default='./tatic3exit-refine3-20250817-12_128-multiview-energy_-10_-1',
                         help='The path of saved models.')
