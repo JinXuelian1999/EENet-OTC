@@ -223,7 +223,7 @@ def main():
                         help='Train dataset out-distribution.')
     parser.add_argument('--valid_dataset', type=str, default='./processed_data_refine3/tatic_2000_valid.txt',
                         help='Valid dataset.')
-    parser.add_argument('--test_dataset', type=str, default='./processed_data_refine3/tatic_2000_test.txt',
+    parser.add_argument('--test_dataset', type=str, default=None,
                         help='Test dataset.')
     parser.add_argument('--dataset_name', type=str, default='tatic',
                         help='Dataset name.')
