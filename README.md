@@ -27,7 +27,7 @@ python data_process_multiview.py --dataset ./data/tatic/ --tag main --save_name 
 After obtaining the training set, validation set, and test set, fine-tune the flow feature extractor.
 
 ```
-python run_multiview_energy.py --pretrained_model_path ./pre-trained_model.bin --vocab_path ./encryptd_vocab.txt --seq_length 128 --learning_rate 2e-5 --labels_num 28 --packet_num 12 --packet_len 128 --m_in -10 --m_out -1 --train_dataset_in ./processed_data/tatic_train.txt --train_dataset_out ./processed_data/cstnet_tatic.txt --valid_dataset ./processed_data/tatic_valid.txt --test_dataset ./processed_data/tatic_test.txt --dataset_name tatic
+python run_multiview_energy.py --pretrained_model_path ./pre-trained_model.bin --vocab_path ./encryptd_vocab.txt --seq_length 128 --learning_rate 2e-5 --labels_num 28 --packet_num 12 --packet_len 128 --m_in -10 --m_out -1 --train_dataset_in ./processed_data/tatic_train.txt --train_dataset_out ./processed_data/cstnet_tatic.txt --valid_dataset ./processed_data/tatic_valid.txt --dataset_name tatic
 ```
 
 Then, train CART decision trees using the traffic features extracted by the feature extractor.
